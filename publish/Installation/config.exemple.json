@@ -1,0 +1,13 @@
+{
+  // Fichier FACULTATIF. Pour l'utiliser, renommez-le en « config.json » (à côté de EnvoiNAS.exe).
+  // Sans lui, l'appli demande l'adresse du NAS au premier lancement.
+
+  // Nom ou adresse IP du NAS :
+  "Serveur": "192.168.1.10",
+
+  // Nom affiché dans l'appli (« Copiez vos photos et vos documents sur le … ») :
+  "NomDuNas": "NAS"
+
+  // Pour imposer une liste de destinations (l'appli ne cherche alors pas d'autres partages) :
+  // , "Destinations": [ { "Nom": "Photos", "Chemin": "\\\\192.168.1.10\\Photos" } ]
+}

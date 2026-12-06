@@ -1,0 +1,10 @@
+bin/
+obj/
+_tests/
+publish/app/
+*.user
+publish/*.zip
+publish/Installation/EnvoiNAS.exe
+publish/*.exe
+_demo/
+outils/icone-apercu.png

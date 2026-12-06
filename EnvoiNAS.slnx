@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/EnvoiNAS.Core/EnvoiNAS.Core.csproj" />
+    <Project Path="src/EnvoiNAS/EnvoiNAS.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/EnvoiNAS.Tests/EnvoiNAS.Tests.csproj" />
+  </Folder>
+</Solution>
